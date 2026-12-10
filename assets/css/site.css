@@ -1,0 +1,13 @@
+/* Styles for the native lightbox in assets/js/site.js (replaces Webflow's lightbox). */
+.site-lightbox{position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.9);padding:4vh 6vw}
+.site-lightbox.is-open{display:flex}
+html.site-lightbox-open{overflow:hidden}
+.site-lightbox__stage{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.site-lightbox__img{max-width:100%;max-height:86vh;object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.site-lightbox__video{width:min(1100px,100%);aspect-ratio:16/9;height:auto;max-height:86vh;border:0;background:#000}
+.site-lightbox__caption{position:absolute;left:0;right:0;bottom:12px;text-align:center;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:0 60px}
+.site-lightbox__btn{position:absolute;background:none;border:0;color:#fff;cursor:pointer;font:300 44px/1 system-ui,sans-serif;padding:10px 16px;opacity:.8}
+.site-lightbox__btn:hover,.site-lightbox__btn:focus-visible{opacity:1}
+.site-lightbox__prev{left:8px;top:50%;transform:translateY(-50%)}
+.site-lightbox__next{right:8px;top:50%;transform:translateY(-50%)}
+.site-lightbox__close{right:8px;top:8px;font-size:40px}
