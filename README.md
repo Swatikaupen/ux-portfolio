@@ -58,4 +58,4 @@ to the settings in `interactions-data.js`, so keep those attributes on elements 
 - **Videos in pages**: YouTube/Vimeo embeds point straight at YouTube/Vimeo instead of going through Webflow's Embedly account.
 - **Webflow's default placeholder image**, which no longer loads on the live site, was removed (it showed as nothing).
 - **Google Analytics** (`G-DQTCY6HZ5Y`) is kept as it was.
-- Password-protected pages need a server to stay private; see the migration notes in the pull request / thread.
+- **Password-protected pages** (`work/dashboard.html`, `work/clinical-healthcare.html`) are encrypted. Visitors see the same "Confidential project" screen and type the same password as on Webflow; the browser then decrypts the page (AES-256-GCM, key derived from the password with PBKDF2-SHA256, 600,000 rounds). The password itself is not stored anywhere in this repo. Once unlocked, a browser remembers it, and one unlock opens both pages. The images on these pages are ordinary files in `assets/images/`, so anyone with a direct image link can still open them. Encryption needs HTTPS (GitHub Pages provides it).
